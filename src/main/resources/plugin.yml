@@ -1,5 +1,5 @@
 name: RewardHologram
-version: '1.0.5'
+version: '1.0.0'
 main: dev.rewardhologram.RewardHologramPlugin
 api-version: '1.21'
 description: Per-player reward holograms with bobbing animation
