@@ -1,6 +1,6 @@
 # RewardHologram 🎁
 
-A Paper 1.21.11 plugin that displays per-player floating reward holograms with bobbing animation, skull rotation, individual reward chances, and cooldowns that persist across server restarts. Supports two rendering engines: classic **armor stands** (max compatibility) and modern **Display entities** (scale, glow, billboard, pop animations and advanced skull effects).
+A Spigot/Paper 1.21.x plugin that displays per-player floating reward holograms with bobbing animation, skull rotation, individual reward chances, and cooldowns that persist across server restarts. Supports two rendering engines: classic **armor stands** (max compatibility) and modern **Display entities** (scale, glow, billboard, pop animations and advanced skull effects).
 
 ## ✨ Features
 
@@ -23,7 +23,7 @@ A Paper 1.21.11 plugin that displays per-player floating reward holograms with b
 - **Persistent cooldowns** — intervals are respected across server restarts via `cooldowns.yml`
 - **Chunk tickets** — keeps hologram chunks loaded to prevent ghost entities when players change worlds
 - **World change cleanup** — holograms are removed immediately when a player changes worlds
-- **No external dependencies** — only requires Paper 1.21.11
+- **No external dependencies** — only requires Spigot or Paper 1.21.11+
 - **Auto cleanup** — removes orphaned entities on startup, shutdown, and when players disconnect
 - **Admin commands** — spawn/remove, active hologram list with coordinates, teleport to hologram, and more
 
@@ -31,7 +31,7 @@ A Paper 1.21.11 plugin that displays per-player floating reward holograms with b
 
 | Dependency | Type | Link |
 |---|---|---|
-| Paper 1.21.11 | Required | [papermc.io](https://papermc.io) |
+| Spigot or Paper 1.21.11+ | Required | [spigotmc.org](https://www.spigotmc.org) / [papermc.io](https://papermc.io) |
 
 No additional plugins required.
 
